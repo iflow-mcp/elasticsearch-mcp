@@ -1,5 +1,5 @@
 {
-  "name": "@awesome-ai/elasticsearch-mcp",
+  "name": "@iflow-mcp/elasticsearch-mcp",
   "version": "1.0.7",
   "description": "Elasticsearch MCP Server",
   "keywords": [
